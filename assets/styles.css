@@ -1186,3 +1186,29 @@ a.fab i,a.fab i::before{color:#25d366;font-size:24px}
 @media (prefers-reduced-motion:reduce){
   .reveal{transform:none;transition:none}
 }
+/* =========================================================
+   TAMPILAN v6: bingkai konten (frame) ala elevenlabs
+   Permintaan pemilik: "coba di buat frame atau outline konten seperti yg ada di elevenlabs".
+   Halaman abu hangat, lalu seluruh konten (header + main) dibingkai
+   garis rambut 1px dengan sudut membulat 22px, dan footer jadi kartu
+   terpisah dengan bingkai yang sama.
+   ========================================================= */
+
+body{background:#f0efeb}
+header{top:14px;left:14px;right:14px;height:64px;
+  border:1px solid var(--hair-light);border-radius:22px 22px 0 0;
+  background:rgba(255,255,255,.94)}
+main{margin:14px 14px 0;padding-top:64px;background:#fff;
+  border:1px solid var(--hair-light);border-top:0;border-radius:0 0 22px 22px}
+main>.section:last-child{border-radius:0 0 21px 21px}
+.section--cream{border-block:1px solid var(--hair-light)}
+footer{margin:14px;background:#fff;border:1px solid var(--hair-light);border-radius:22px;
+  padding-block:clamp(44px,5vw,72px) 26px}
+
+@media (max-width:620px){
+  header{top:8px;left:8px;right:8px;border-radius:16px 16px 0 0}
+  main{margin:8px 8px 0;border-radius:0 0 16px 16px}
+  main>.section:last-child{border-radius:0 0 15px 15px}
+  footer{margin:8px;border-radius:16px}
+}
+
