@@ -16,13 +16,13 @@ nav.contact = Contact
 # Banner typewriter: hero.lede tetap di depan, hanya bagian cycleN yang berganti
 # format: kata kerja | bagian benda
 hero.lede = We
-hero.mid = Your
+hero.mid = your
 hero.tail = 
 hero.cycle1 = help | IT
-hero.cycle2 = secure | Data
-hero.cycle3 = automate | Workflows
-hero.cycle4 = stretch | Budget
-hero.cycle5 = drive | Growth
+hero.cycle2 = secure | data
+hero.cycle3 = automate | workflows
+hero.cycle4 = stretch | budget
+hero.cycle5 = drive | growth
 hero.final = are|your|*trusted|*partners
 hero.sub = Independent IT consulting for support, infrastructure, security, and cloud.
 cta.get_quote = Get a Quote
