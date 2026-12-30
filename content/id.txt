@@ -24,6 +24,7 @@ hero.cycle3 = otomatiskan | proses
 hero.cycle4 = maksimalkan | anggaran
 hero.cycle5 = dorong | pertumbuhan
 hero.final = *mitra|*terpercaya|Anda
+hero.sub = Konsultan TI independen untuk dukungan, infrastruktur, keamanan, dan cloud.
 cta.get_quote = Dapatkan Penawaran
 cta.explore_services = Lihat Layanan
 

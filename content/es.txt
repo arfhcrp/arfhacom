@@ -24,6 +24,7 @@ hero.cycle3 = automatizamos | operación
 hero.cycle4 = aprovechamos | presupuesto
 hero.cycle5 = impulsamos | crecimiento
 hero.final = somos|*socio|*de confianza
+hero.sub = Consultoría TI independiente para soporte, infraestructura, seguridad y nube.
 cta.get_quote = Solicitar cotización
 cta.explore_services = Explorar servicios
 

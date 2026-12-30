@@ -4,9 +4,10 @@
   <meta charset="utf-8" />
   <title>Arfhacom | IT Consulting</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#f4f2ec" />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=5" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=5" />
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
 
   <!-- SEO (static; optional to localize) -->
   <meta name="description" content="Arfhacom provides dependable IT consulting in support, infrastructure, systems, security, training, and consultation." />
@@ -36,22 +37,12 @@
   {"@context":"https://schema.org","@type":"Organization","name":"Arfhacom","alternateName":"Arfha Computindo","url":"https://arfha.com/","logo":"https://arfha.com/assets/logo-512.png","email":"hello@arfhacorp.com","address":{"@type":"PostalAddress","addressLocality":"Kota Bogor","addressRegion":"West Java","addressCountry":"Indonesia","postalCode":"16112"}}
   </script>
 
+  <link rel="stylesheet" href="assets/fonts/inter.css" />
   <link rel="stylesheet" href="assets/bootstrap-icons/bootstrap-icons.min.css" />
-  <link rel="stylesheet" href="assets/styles.css?v=26" />
+  <link rel="stylesheet" href="assets/styles.css?v=27" />
 </head>
 
 <body>
-  <!-- Preloader -->
-  <div id="preloader" aria-live="polite" aria-busy="true">
-    <div class="pl-line" aria-hidden="true"><i></i></div>
-    <div class="pl-meta">
-      <span class="pl-txt" data-i18n="preloader.loading"></span>
-      <span class="pl-pct" aria-hidden="true">0%</span>
-    </div>
-  </div>
-
-  <div class="progress" id="progress" aria-hidden="true"></div>
-
   <header id="siteHeader">
     <div class="bar">
       <div class="brand-wrap">
@@ -105,13 +96,11 @@
   <main>
     <!-- HERO -->
     <section class="hero" id="home">
-      <div class="hero-glow g1" aria-hidden="true"></div>
-      <div class="hero-glow g2" aria-hidden="true"></div>
-      <div class="hero-leds" aria-hidden="true"></div>
       <div class="hero-inner">
         <div class="hero-grid">
         <div class="hero-copy">
           <div id="typewrite" class="display reveal"><span class="tw-fix" id="twLede">We</span> <span id="twFinal"></span> <span class="tw-kunci" id="twV">Help</span> <span class="tw-fix" id="twMid">Your</span> <span class="tw-kunci" id="twN">IT</span><span class="caret" aria-hidden="true"></span> <span class="tw-fix" id="twTail"></span></div>
+          <p class="hero-sub reveal" data-i18n="hero.sub"></p>
           <div class="cta-row reveal">
             <a class="btn primary" href="#quote" rel="noopener" data-i18n="cta.get_quote"></a>
             <a class="btn ghost" href="#services" rel="noopener" data-i18n="cta.explore_services"></a>
@@ -198,7 +187,7 @@
     </section>
 
     <!-- 03 TESTIMONIALS -->
-    <section class="section section--base" id="testimonials">
+    <section class="section section--paper" id="testimonials">
       <div class="tst-head">
         <div class="sec-head reveal">
           <span class="sec-num">03</span>
@@ -242,7 +231,7 @@
     </section>
 
     <!-- 04 PORTFOLIO -->
-    <section class="section section--white" id="pastwork">
+    <section class="section section--cream" id="pastwork">
       <div class="sec-head reveal">
         <span class="sec-num">04</span>
         <h2 data-i18n="pastwork.title"></h2>
@@ -281,7 +270,7 @@
     </section>
 
     <!-- 05 GET QUOTE -->
-    <section class="section section--base" id="quote">
+    <section class="section section--paper" id="quote">
       <div class="sec-head reveal">
         <span class="sec-num">05</span>
         <h2 data-i18n="quote.title"></h2>
@@ -389,6 +378,6 @@
   <button id="toTop" class="to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i>
   </button>
 
-  <script src="assets/app.js?v=26" defer></script>
+  <script src="assets/app.js?v=27" defer></script>
 </body>
 </html>

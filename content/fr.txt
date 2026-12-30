@@ -24,6 +24,7 @@ hero.cycle3 = automatisons | processus
 hero.cycle4 = respectons | budgets
 hero.cycle5 = favorisons | objectifs
 hero.final = sommes|votre|*partenaire
+hero.sub = Conseil informatique indépendant pour le support, l'infrastructure, la sécurité et le cloud.
 cta.get_quote = Obtenir un devis
 cta.explore_services = Découvrir les services
 
